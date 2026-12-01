@@ -520,19 +520,41 @@
           <article class="project-card tilt spotlight-card card--static" data-category="dam js">
             <div class="project-card-inner">
               <header class="project-card-head">
-                <p class="project-type">Práctica DAM</p>
-                <h3 class="project-title">Gestor de biblioteca</h3>
+                <p class="project-type">App Android</p>
+                <h3 class="project-title">Páginas</h3>
               </header>
               <p class="project-desc">
-                Aplicación orientada a organizar colecciones de libros y mangas mediante estructuras de datos ordenadas y persistencia lógica.
+                Mi biblioteca en el móvil: los libros se ven en una estantería con lomos, baldas, temas y adornos. Busca por título o ISBN, escanea el código de barras y lleva rachas, retos y notas. Sin cuenta: todo se guarda en el móvil.
               </p>
               <ul class="project-tags">
                 <li>Java</li>
-                <li>Estructura de Datos</li>
-                <li>POO</li>
+                <li>Android WebView</li>
+                <li>JavaScript Vanilla</li>
+                <li>ML Kit</li>
               </ul>
               <div class="project-actions">
-                <span class="project-link project-link--soon" aria-disabled="true">Próximamente</span>
+                <button type="button" class="project-link" data-galeria="paginas" aria-label="Ver capturas de la app Páginas">Ver capturas</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card tilt spotlight-card card--static" data-category="dam">
+            <div class="project-card-inner">
+              <header class="project-card-head">
+                <p class="project-type">Terminal / Python</p>
+                <h3 class="project-title">Navaja</h3>
+              </header>
+              <p class="project-desc">
+                Caja de herramientas de terminal con más de 40 órdenes en castellano: ordenar Descargas, renombrar fotos, convertir archivos, calcular subredes, repasar con tarjetas… Siempre enseña lo que va a hacer, pregunta y se puede deshacer.
+              </p>
+              <ul class="project-tags">
+                <li>Python</li>
+                <li>CLI</li>
+                <li>Typer + Rich</li>
+                <li>pytest</li>
+              </ul>
+              <div class="project-actions">
+                <a class="project-link" href="https://github.com/SergioCHP/Proyecto-CLI" target="_blank" rel="noopener noreferrer" aria-label="Ver código del proyecto Navaja">Ver código</a>
               </div>
             </div>
           </article>
@@ -738,6 +760,22 @@
         </div>
       </div>
 
+      <!-- Galería de capturas de proyectos (Páginas). Se rellena desde script.js -->
+      <div class="modal cert-modal captura-modal" id="galeriaModal" aria-hidden="true">
+        <div class="modal__backdrop" data-cerrar-galeria></div>
+        <div class="cert-modal__panel" role="dialog" aria-modal="true" aria-labelledby="galeriaModalTitle">
+          <button type="button" class="modal__close" data-cerrar-galeria aria-label="Cerrar visor">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+          <h3 id="galeriaModalTitle" class="cert-modal__title"></h3>
+          <div class="cert-modal__img-wrap">
+            <button type="button" class="captura-modal__paso captura-modal__paso--prev" data-galeria-paso="-1" aria-label="Captura anterior">&#8249;</button>
+            <img id="galeriaModalImg" alt="" />
+            <button type="button" class="captura-modal__paso captura-modal__paso--next" data-galeria-paso="1" aria-label="Captura siguiente">&#8250;</button>
+          </div>
+        </div>
+      </div>
+
       <script src="js/a11y.js"></script>
       <script src="js/theme.js"></script>
       <script src="js/script.js"></script>
@@ -754,4 +792,4 @@
       </script>
 
   </body>
-</html>
+</html>

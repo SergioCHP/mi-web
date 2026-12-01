@@ -1166,6 +1166,12 @@ html:not([data-theme="light"]) .filter-btn.is-active {
   box-shadow: 0 6px 18px color-mix(in srgb, var(--accent) 30%, transparent);
 }
 
+/* El mismo estilo sirve para <button> (p. ej. «Ver capturas») */
+button.project-link {
+  cursor: pointer;
+  line-height: inherit;
+}
+
 /* Botón de proyecto aún sin enlace */
 .project-link--soon,
 .project-link--soon:hover {

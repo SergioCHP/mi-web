@@ -12,7 +12,14 @@ Las versiones anteriores a la 1.0.0 se han reconstruido a partir del historial d
 
 ## [Sin publicar]
 
-_Nada todavía._
+### Añadido
+- **Proyecto Páginas:** tarjeta de mi app Android de biblioteca (estantería con temas y adornos, escáner de ISBN, rachas y notas). Como el repositorio es privado, el botón «Ver capturas» abre una galería con 9 capturas (flechas, teclado y pies en ES/VA). Capturas en `images/paginas/` en WebP.
+- **Proyecto Navaja:** tarjeta de mi caja de herramientas de terminal en Python, con enlace al repositorio `Proyecto-CLI`.
+- Farolillo responde sobre Páginas y Navaja, y la pregunta del quiz sobre el gestor pasa a ser sobre Navaja.
+
+### Cambiado
+- La tarjeta «Gestor de biblioteca» (Próximamente) se sustituye por Páginas, también en las respuestas de Farolillo.
+- Farolillo incluye Python entre los lenguajes de Sergio.
 
 ## [1.4.0] — 2026-11-10
 

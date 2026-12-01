@@ -1142,12 +1142,12 @@
         "lenguaje favorito"
       ],
       "es": [
-        "Su arsenal: Java, JavaScript, HTML5, CSS3 y Git. Y aprendiendo más cada semana.",
-        "Java para lo de clase, JavaScript, HTML y CSS para la web, y Git para no perder nada. Con eso ha montado todo esto."
+        "Su arsenal: Java, JavaScript, HTML5, CSS3, Python y Git. Y aprendiendo más cada semana.",
+        "Java para lo de clase, JavaScript, HTML y CSS para la web, Python para sus herramientas de terminal y Git para no perder nada. Con eso ha montado todo esto."
       ],
       "va": [
-        "El seu arsenal: Java, JavaScript, HTML5, CSS3 i Git. I aprenent més cada setmana.",
-        "Java per a les coses de classe, JavaScript, HTML i CSS per a la web, i Git per a no perdre res. Amb això ha muntat tot açò."
+        "El seu arsenal: Java, JavaScript, HTML5, CSS3, Python i Git. I aprenent més cada setmana.",
+        "Java per a les coses de classe, JavaScript, HTML i CSS per a la web, Python per a les seues eines de terminal i Git per a no perdre res. Amb això ha muntat tot açò."
       ],
       "sugerencias": {
         "es": [
@@ -1424,12 +1424,12 @@
         "todos los proyectos"
       ],
       "es": [
-        "Cuatro destacados:\n• Esta web personal (HTML, CSS y JS vanilla)\n• Un minijuego JRPG por turnos en Canvas\n• Un gestor de biblioteca en Java\n• Una web temática de El Señor de los Anillos en WordPress",
-        "Su web, un minijuego JRPG al estilo Final Fantasy VII, un gestor de biblioteca en Java y una web de El Señor de los Anillos hecha con WordPress. En la sección de proyectos puedes filtrarlos."
+        "Cinco destacados:\n• Esta web personal (HTML, CSS y JS vanilla)\n• Un minijuego JRPG por turnos en Canvas\n• Páginas, una app Android para su biblioteca\n• Navaja, una caja de herramientas de terminal en Python\n• Una web temática de El Señor de los Anillos en WordPress",
+        "Su web, un minijuego JRPG al estilo Final Fantasy VII, Páginas (una app Android con su estantería de libros), Navaja (una herramienta de terminal en Python) y una web de El Señor de los Anillos hecha con WordPress. En la sección de proyectos puedes filtrarlos."
       ],
       "va": [
-        "Quatre destacats:\n• Esta web personal (HTML, CSS i JS vanilla)\n• Un minijoc JRPG per torns en Canvas\n• Un gestor de biblioteca en Java\n• Una web temàtica d’El Senyor dels Anells en WordPress",
-        "La seua web, un minijoc JRPG a l’estil Final Fantasy VII, un gestor de biblioteca en Java i una web d’El Senyor dels Anells feta amb WordPress. En la secció de projectes pots filtrar-los."
+        "Cinc destacats:\n• Esta web personal (HTML, CSS i JS vanilla)\n• Un minijoc JRPG per torns en Canvas\n• Páginas, una app Android per a la seua biblioteca\n• Navaja, una caixa d’eines de terminal en Python\n• Una web temàtica d’El Senyor dels Anells en WordPress",
+        "La seua web, un minijoc JRPG a l’estil Final Fantasy VII, Páginas (una app Android amb la seua prestatgeria de llibres), Navaja (una eina de terminal en Python) i una web d’El Senyor dels Anells feta amb WordPress. En la secció de projectes pots filtrar-los."
       ],
       "enlace": {
         "href": "index.html#proyectos",
@@ -1439,14 +1439,14 @@
       "sugerencias": {
         "es": [
           "Minijuego JRPG",
-          "Gestor de biblioteca",
-          "Web de WordPress",
+          "App Páginas",
+          "Navaja",
           "Esta web"
         ],
         "va": [
           "Minijoc JRPG",
-          "Gestor de biblioteca",
-          "Web de WordPress",
+          "App Páginas",
+          "Navaja",
           "Esta web"
         ]
       },
@@ -1480,26 +1480,67 @@
       "peso": 0.95
     },
     {
-      "id": "gestor-biblioteca",
+      "id": "app-paginas",
       "frases": [
-        "gestor de biblioteca",
-        "gestor",
-        "aplicacion java",
+        "app paginas",
+        "la app paginas",
+        "paginas android",
+        "app de libros",
+        "app android",
+        "aplicacion android",
+        "su app",
+        "tiene app",
+        "app de la biblioteca",
         "app java",
+        "aplicacion java",
         "proyecto java",
-        "aplicacio java",
-        "gestor biblioteca",
-        "cuando sale el gestor",
-        "proximamente"
+        "aplicacio android",
+        "app de llibres",
+        "gestor de biblioteca"
       ],
       "es": [
-        "Una práctica de DAM en Java para organizar colecciones de libros y mangas con estructuras de datos ordenadas y POO.",
-        "Su gestor de biblioteca: Java, POO y estructuras de datos para tener los libros y mangas bien ordenados. Muy de bibliotecario friki."
+        "Páginas es su app Android para la biblioteca: los libros se ven por el lomo en una estantería con temas y adornos, busca por título o ISBN, escanea el código de barras y lleva rachas y retos de lectura. En la tarjeta del proyecto tienes las capturas.",
+        "Su app de libros: Java por fuera (Android con WebView) y HTML, CSS y JS sin frameworks por dentro. Sin cuenta, todo en el móvil. Bibliotecario friki nivel: estantería con dragones."
       ],
       "va": [
-        "Una pràctica de DAM en Java per a organitzar col·leccions de llibres i mangues amb estructures de dades ordenades i POO.",
-        "El seu gestor de biblioteca: Java, POO i estructures de dades per a tindre els llibres i mangues ben ordenats. Molt de bibliotecari friqui."
+        "Páginas és la seua app Android per a la biblioteca: els llibres es veuen pel llom en una prestatgeria amb temes i adorns, busca per títol o ISBN, escaneja el codi de barres i porta ratxes i reptes de lectura. En la targeta del projecte tens les captures.",
+        "La seua app de llibres: Java per fora (Android amb WebView) i HTML, CSS i JS sense frameworks per dins. Sense compte, tot al mòbil. Bibliotecari friqui nivell: prestatgeria amb dracs."
       ],
+      "enlace": {
+        "href": "index.html#proyectos",
+        "es": "Ver proyectos",
+        "va": "Veure projectes"
+      },
+      "tema": "proyectos",
+      "item": true,
+      "peso": 1.05
+    },
+    {
+      "id": "navaja-cli",
+      "frases": [
+        "navaja",
+        "proyecto cli",
+        "cli",
+        "terminal",
+        "linea de comandos",
+        "proyecto python",
+        "herramienta de terminal",
+        "caja de herramientas",
+        "linia d ordres"
+      ],
+      "es": [
+        "Navaja es su caja de herramientas de terminal en Python: más de 40 órdenes en castellano para ordenar Descargas, renombrar fotos, convertir archivos, calcular subredes o repasar con tarjetas. Antes de tocar nada, enseña lo que va a hacer y pregunta.",
+        "Su navaja suiza para la terminal: Python, Typer y Rich, con menú interactivo, acciones que se deshacen y cientos de tests. La que más usa: ordenar la carpeta Descargas."
+      ],
+      "va": [
+        "Navaja és la seua caixa d’eines de terminal en Python: més de 40 ordres en castellà per a ordenar Descàrregues, canviar el nom de fotos, convertir arxius, calcular subxarxes o repassar amb targetes. Abans de tocar res, mostra el que farà i pregunta.",
+        "La seua navalla suïssa per a la terminal: Python, Typer i Rich, amb menú interactiu, accions que es desfan i centenars de tests. La que més usa: ordenar la carpeta Descàrregues."
+      ],
+      "enlace": {
+        "href": "https://github.com/SergioCHP/Proyecto-CLI",
+        "es": "Ver código",
+        "va": "Veure codi"
+      },
       "tema": "proyectos",
       "item": true,
       "peso": 1.05
@@ -4282,11 +4323,11 @@
       ],
       "es": [
         "Sí, la web se adapta a móvil, tablet y escritorio. En el móvil yo me hago un poco más pequeño, pero brillo igual.",
-        "No hay app que descargar: la web es responsive y funciona en cualquier pantalla. Pruébala en el móvil, que también salgo."
+        "Esta web no necesita app: es responsive y funciona en cualquier pantalla. Pruébala en el móvil, que también salgo. (Si buscas su app de libros, pregúntame por Páginas.)"
       ],
       "va": [
         "Sí, la web s’adapta a mòbil, tauleta i escriptori. Al mòbil em faig un poc més menut, però brille igual.",
-        "No hi ha app per a descarregar: la web és responsive i funciona en qualsevol pantalla. Prova-la al mòbil, que també isc."
+        "Esta web no necessita app: és responsive i funciona en qualsevol pantalla. Prova-la al mòbil, que també isc. (Si busques la seua app de llibres, pregunta’m per Páginas.)"
       ]
     },
     {
@@ -4699,10 +4740,10 @@
         "que se hace con java"
       ],
       "es": [
-        "Java es un lenguaje orientado a objetos que se usa en apps de Android, servidores y mil cosas más. En DAM es el pan de cada día. Su gestor de biblioteca está en Java."
+        "Java es un lenguaje orientado a objetos que se usa en apps de Android, servidores y mil cosas más. En DAM es el pan de cada día. Su app Páginas para Android tiene Java por dentro."
       ],
       "va": [
-        "Java és un llenguatge orientat a objectes que s’usa en apps d’Android, servidors i mil coses més. En DAM és el pa de cada dia. El seu gestor de biblioteca està en Java."
+        "Java és un llenguatge orientat a objectes que s’usa en apps d’Android, servidors i mil coses més. En DAM és el pa de cada dia. La seua app Páginas per a Android té Java per dins."
       ],
       "peso": 1.1,
       "sugerencias": {
@@ -8467,24 +8508,24 @@
       },
       {
         "es": {
-          "pregunta": "¿En qué lenguaje está su gestor de biblioteca?",
+          "pregunta": "¿En qué lenguaje está Navaja, su herramienta de terminal?",
           "opciones": [
-            "Java",
+            "Python",
             "PHP",
             "Swift"
           ],
           "correcta": 0,
-          "explicacion": "Java, POO y estructuras de datos: DAM puro."
+          "explicacion": "Python 3.12, con Typer y Rich, y todas las órdenes en castellano."
         },
         "va": {
-          "pregunta": "En quin llenguatge està el seu gestor de biblioteca?",
+          "pregunta": "En quin llenguatge està Navaja, la seua eina de terminal?",
           "opciones": [
-            "Java",
+            "Python",
             "PHP",
             "Swift"
           ],
           "correcta": 0,
-          "explicacion": "Java, POO i estructures de dades: DAM pur."
+          "explicacion": "Python 3.12, amb Typer i Rich, i totes les ordres en castellà."
         }
       },
       {

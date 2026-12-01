@@ -165,9 +165,14 @@
           caseLink: "Caso de estudio"
         },
         {
-          desc: "Aplicación orientada a organizar colecciones de libros y mangas mediante estructuras de datos ordenadas y persistencia lógica.",
-          link: "Próximamente",
-          aria: "Código del Gestor de biblioteca: próximamente"
+          desc: "Mi biblioteca en el móvil: los libros se ven en una estantería con lomos, baldas, temas y adornos. Busca por título o ISBN, escanea el código de barras y lleva rachas, retos y notas. Sin cuenta: todo se guarda en el móvil.",
+          link: "Ver capturas",
+          aria: "Ver capturas de la app Páginas"
+        },
+        {
+          desc: "Caja de herramientas de terminal con más de 40 órdenes en castellano: ordenar Descargas, renombrar fotos, convertir archivos, calcular subredes, repasar con tarjetas… Siempre enseña lo que va a hacer, pregunta y se puede deshacer.",
+          link: "Ver código",
+          aria: "Ver código del proyecto Navaja"
         },
         {
           desc: "Página web temática desarrollada con WordPress. Un proyecto del año pasado centrado en el diseño, personalización y gestión de contenidos.",
@@ -350,9 +355,14 @@
           caseLink: "Cas d'estudi"
         },
         {
-          desc: "Aplicació orientada a organitzar col·leccions de llibres i mangues mitjançant estructures de dades ordenades i persistència lògica.",
-          link: "Pròximament",
-          aria: "Codi del Gestor de biblioteca: pròximament"
+          desc: "La meua biblioteca al mòbil: els llibres es veuen en una prestatgeria amb lloms, prestatges, temes i adorns. Busca per títol o ISBN, escaneja el codi de barres i porta ratxes, reptes i notes. Sense compte: tot es guarda al mòbil.",
+          link: "Veure captures",
+          aria: "Veure captures de l'app Páginas"
+        },
+        {
+          desc: "Caixa d'eines de terminal amb més de 40 ordres en castellà: ordenar Descàrregues, canviar el nom de fotos, convertir arxius, calcular subxarxes, repassar amb targetes… Sempre mostra el que farà, pregunta i es pot desfer.",
+          link: "Veure codi",
+          aria: "Veure codi del projecte Navaja"
         },
         {
           desc: "Pàgina web temàtica desenvolupada amb WordPress. Un projecte de l'any passat centrat en el disseny, personalització i gestió de continguts.",
@@ -1281,6 +1291,103 @@ const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBh
 })();
 
 /* =========================================================
+   GALERÍA DE CAPTURAS DE PROYECTOS (Páginas)
+   Reutiliza los estilos del visor de certificados y de capturas.
+   ========================================================= */
+(() => {
+  const modal = document.getElementById("galeriaModal");
+  const imagen = document.getElementById("galeriaModalImg");
+  const titulo = document.getElementById("galeriaModalTitle");
+  const botones = document.querySelectorAll("[data-galeria]");
+  if (!modal || !imagen || !titulo || !botones.length) return;
+
+  const enVa = () => (document.documentElement.getAttribute("lang") || "").startsWith("ca");
+  const t = (es, va) => (enVa() ? va : es);
+
+  // Cada captura: archivo y pie en castellano y valenciano
+  const GALERIAS = {
+    paginas: {
+      nombre: "Páginas",
+      capturas: [
+        ["images/paginas/estanteria.webp", "Estantería", "Prestatgeria"],
+        ["images/paginas/adornos.webp", "Adornos en las baldas", "Adorns als prestatges"],
+        ["images/paginas/ficha.webp", "Ficha de libro", "Fitxa de llibre"],
+        ["images/paginas/progreso.webp", "Progreso y rachas", "Progrés i ratxes"],
+        ["images/paginas/leer.webp", "Sesión de lectura", "Sessió de lectura"],
+        ["images/paginas/cuaderno.webp", "Cuaderno de citas y notas", "Quadern de cites i notes"],
+        ["images/paginas/deseos.webp", "Lista de deseos", "Llista de desitjos"],
+        ["images/paginas/tema-torre.webp", "Tema Torre del dragón", "Tema Torre del drac"],
+        ["images/paginas/tema-nave.webp", "Tema Nave espacial", "Tema Nau espacial"]
+      ]
+    }
+  };
+
+  const focus = window.a11y ? window.a11y.modal(modal, () => cerrar()) : null;
+  let galeria = null;
+  let indice = 0;
+
+  const pintar = () => {
+    const lista = galeria.capturas;
+    const [src, es, va] = lista[indice];
+    const pie = t(es, va);
+    imagen.src = src;
+    imagen.alt = `${galeria.nombre}: ${pie}`;
+    titulo.textContent = `${galeria.nombre} · ${pie} · ${indice + 1}/${lista.length}`;
+    modal.querySelectorAll("[data-galeria-paso]").forEach((b) => { b.hidden = lista.length < 2; });
+    modal.querySelector(".modal__close")?.setAttribute("aria-label", t("Cerrar visor", "Tancar visor"));
+    modal.querySelector('[data-galeria-paso="-1"]')?.setAttribute("aria-label", t("Captura anterior", "Captura anterior"));
+    modal.querySelector('[data-galeria-paso="1"]')?.setAttribute("aria-label", t("Captura siguiente", "Captura següent"));
+    // Precarga la siguiente para que el cambio sea inmediato
+    const sig = lista[(indice + 1) % lista.length];
+    if (sig) new Image().src = sig[0];
+  };
+
+  const mover = (paso) => {
+    const total = galeria?.capturas.length || 0;
+    if (total < 2) return;
+    indice = (indice + paso + total) % total;
+    pintar();
+  };
+
+  const onTecla = (e) => {
+    if (e.key === "ArrowRight") mover(1);
+    if (e.key === "ArrowLeft") mover(-1);
+  };
+
+  function abrir(id) {
+    galeria = GALERIAS[id];
+    if (!galeria) return;
+    indice = 0;
+    pintar();
+    modal.classList.add("is-open");
+    modal.setAttribute("aria-hidden", "false");
+    document.body.classList.add("modal-open");
+    document.addEventListener("keydown", onTecla);
+    if (focus) focus.abierto(modal.querySelector(".modal__close"));
+  }
+
+  function cerrar() {
+    if (!modal.classList.contains("is-open")) return;
+    modal.classList.remove("is-open");
+    modal.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("modal-open");
+    document.removeEventListener("keydown", onTecla);
+    imagen.removeAttribute("src");
+    if (focus) focus.cerrado();
+  }
+
+  botones.forEach((b) => b.addEventListener("click", () => abrir(b.dataset.galeria)));
+  modal.querySelectorAll("[data-cerrar-galeria]").forEach((el) => el.addEventListener("click", cerrar));
+  modal.querySelectorAll("[data-galeria-paso]").forEach((b) =>
+    b.addEventListener("click", () => mover(Number(b.dataset.galeriaPaso))));
+
+  // Si se cambia el idioma con la galería abierta, se traducen el pie y los botones
+  new MutationObserver(() => {
+    if (galeria && modal.classList.contains("is-open")) pintar();
+  }).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+})();
+
+/* =========================================================
    WIDGET DISCRETO DEL TIEMPO — Open-Meteo
    ========================================================= */
 (() => {
@@ -2046,4 +2153,4 @@ searchChips.forEach((chip) => {
     startAutoPlay();
     document.addEventListener("visibilitychange", () => (document.hidden ? stopAutoPlay() : startAutoPlay()));
   }
-})();
+})();
